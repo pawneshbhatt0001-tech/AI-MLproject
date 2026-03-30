@@ -95,10 +95,10 @@ HOW TO RUN THE PROJECT
 Step 1: Open terminal or command prompt.
 Step 2: Go to the project folder.
 Step 3: Run the Python file using:
-Attendance_monitor.py
+Attendance.py
 
 FILES INCLUDED IN THE PROJECT
-1.Attendance_monitor.py
+1.Attendance.py
 2.README.md
 3.Project Report
 
